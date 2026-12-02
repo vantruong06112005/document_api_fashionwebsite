@@ -1,0 +1,27 @@
+info:
+  name: webhookGhnDelivered
+  type: http
+  seq: 20
+
+http:
+  method: POST
+  url: "{{baseurl}}/returns/webhooks/ghn"
+  headers:
+    - name: X-GHN-Webhook-Secret
+      value: fashion-ghn-webhook-secret
+  auth: none
+  body:
+    type: json
+    data: |-
+      {
+        "OrderCode": "GHN-RET-DEMO-REPLACE-ME",
+        "Status": "delivered",
+        "Description": "GHN đã giao kiện hàng hoàn về tới kho cửa hàng"
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

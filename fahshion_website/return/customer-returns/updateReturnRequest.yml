@@ -20,7 +20,12 @@ http:
         ],
         "bankName": "MB Bank",
         "accountNumber": "9876543210",
-        "accountHolderName": "NGUYEN VAN A"
+        "accountHolderName": "NGUYEN VAN A",
+        "selfDropOff": false,
+        "pickupAddressId": null,
+        "pickupContactName": "NGUYEN VAN A",
+        "pickupPhone": "0901234567",
+        "retainedImageUrls": null
       }
   auth: inherit
 

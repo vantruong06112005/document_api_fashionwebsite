@@ -11,7 +11,8 @@ http:
     type: json
     data: |-
       {
-        "instructionNote": "Vui lòng đóng gói nguyên tem mác và gửi trả về kho trong vòng 7 ngày."
+        "instructionNote": "Vui lòng đóng gói nguyên tem mác và gửi trả về kho trong vòng 7 ngày.",
+        "autoCreateShippingOrder": true
       }
 
 settings:

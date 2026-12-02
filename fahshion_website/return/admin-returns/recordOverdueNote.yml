@@ -12,7 +12,7 @@ http:
     data: |-
       {
         "overdueReason": "Kho đang quá tải kiểm kê cuối tuần, cần thêm thời gian đối soát.",
-        "estimatedCompletionAt": "2026-11-20T17:00:00"
+        "estimatedCompletionAt": "2027-01-15T17:00:00"
       }
 
 settings:

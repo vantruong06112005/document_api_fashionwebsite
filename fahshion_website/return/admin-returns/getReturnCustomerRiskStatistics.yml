@@ -1,0 +1,16 @@
+info:
+  name: getReturnCustomerRiskStatistics
+  type: http
+  seq: 26
+
+http:
+  method: GET
+  url: "{{baseurl}}/admin/returns/statistics/customer-risks?minReturns=2&topLimit=10&from=2026-11-01&to=2026-11-25"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

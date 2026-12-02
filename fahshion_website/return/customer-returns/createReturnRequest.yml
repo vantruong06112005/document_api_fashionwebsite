@@ -21,7 +21,11 @@ http:
         ],
         "bankName": "Vietcombank",
         "accountNumber": "0123456789",
-        "accountHolderName": "NGUYEN VAN A"
+        "accountHolderName": "NGUYEN VAN A",
+        "selfDropOff": false,
+        "pickupAddressId": null,
+        "pickupContactName": "NGUYEN VAN A",
+        "pickupPhone": "0901234567"
       }
   auth: inherit
 

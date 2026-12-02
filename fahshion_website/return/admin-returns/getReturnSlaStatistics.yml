@@ -1,0 +1,16 @@
+info:
+  name: getReturnSlaStatistics
+  type: http
+  seq: 25
+
+http:
+  method: GET
+  url: "{{baseurl}}/admin/returns/statistics/sla-performance?from=2026-11-01&to=2026-11-25"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

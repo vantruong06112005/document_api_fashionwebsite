@@ -1,0 +1,16 @@
+info:
+  name: getMyOrderById
+  type: http
+  seq: 12
+
+http:
+  method: GET
+  url: "{{baseurl}}/orders/my-orders/1"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: true
